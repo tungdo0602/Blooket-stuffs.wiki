@@ -7,9 +7,8 @@
 if(!typeof oldsv){
     const oldsv = getStateNode().props.liveGameController.setVal;
 }
-getStateNode().props.liveGameController.setVal = function(e,t){
-    console.log(e)
-    console.log(t)
+getStateNode().props.liveGameController.setVal = function(){
+    //do somethings with arguments
     return oldsv.apply(this, arguments)
 }
 ```
